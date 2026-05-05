@@ -1,0 +1,27 @@
+# API Nomes
+
+API desenvolvida com Spring Boot para cadastro de pessoas e sobrenomes.
+
+## Tecnologias
+
+Java 17  
+Spring Boot  
+Spring Data JPA  
+MySQL  
+Docker  
+Lombok  
+
+## Como subir o banco de dados com Docker
+
+Execute o comando abaixo no terminal:
+
+```bash
+docker run -d \
+  --name mysql \
+  --rm \
+  -e MYSQL_ROOT_PASSWORD=root_pwd \
+  -e MYSQL_DATABASE=api_nomes \
+  -e MYSQL_USER=new_user \
+  -e MYSQL_PASSWORD=my_pwd \
+  -p 3306:3306 \
+  mysql
